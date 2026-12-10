@@ -1,0 +1,9 @@
+{
+    "mantissa_size": 3,
+    "exponent_size": 4,
+    "enable_inf": false,
+    "is_signed": true,
+    "enable_denorm": true,
+    "rounding_mode": "RTNE",
+    "enable_saturate": true
+}
